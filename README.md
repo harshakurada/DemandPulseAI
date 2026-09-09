@@ -49,6 +49,8 @@ notebook, the UI says so rather than inventing one.
 
 ---
 
+LIVE LINK: https://demandpulseai-joct5lfduxjbhwavnpjfks.streamlit.app/
+
 ## Project Structure
 
 ```
